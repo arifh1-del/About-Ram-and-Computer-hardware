@@ -1,4 +1,6 @@
-or this project, I explored how QR codes store information, how error correction works, and how scammers misuse QR codes. I used the official DENSO WAVE QR Code documentation to understand the technical structure and error-correction system. I also reviewed cybersecurity information from the Federal Trade Commission (FTC) and the FBI to identify real-world QR code scams.
+Introduction 
+
+For this project, I explored how QR codes store information, how error correction works, and how scammers misuse QR codes. I used the official DENSO WAVE QR Code documentation to understand the technical structure and error-correction system. I also reviewed cybersecurity information from the Federal Trade Commission (FTC) and the FBI to identify real-world QR code scams.
 
 I focused on three areas:
 
